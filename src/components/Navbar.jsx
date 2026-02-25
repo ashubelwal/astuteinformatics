@@ -30,7 +30,7 @@ export default function Navbar() {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
                 {/* Logo — both images stacked; opacity cross-fades between them */}
                 <Link to="hero" smooth duration={600} className="cursor-pointer group">
-                    <div className="relative h-[133px] w-[280px] group-hover:scale-105 transition-transform duration-300">
+                    <div className="relative h-[73px] w-[145px] group-hover:scale-105 transition-transform duration-300">
                         {/* Light logo — shown on dark hero (not scrolled) */}
                         <img
                             src="/logo.png"
@@ -43,7 +43,7 @@ export default function Navbar() {
                             src="/logo-dark.png"
                             alt=""
                             aria-hidden="true"
-                            className={`absolute inset-0 h-full w-full object-contain p-5 transition-opacity duration-300 ${scrolled ? 'opacity-100' : 'opacity-0'}`}
+                            className={`absolute inset-0 h-full w-full object-contain pt-4 transition-opacity duration-300 ${scrolled ? 'opacity-100' : 'opacity-0'}`}
                         />
                     </div>
                 </Link>

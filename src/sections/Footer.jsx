@@ -37,7 +37,7 @@ export default function Footer() {
                             <img
                                 src="/logo.png"
                                 alt="Astute Informatics"
-                                className="h-20 w-auto object-contain"
+                                className="h-[73px] w-[145px] object-contain"
                             />
                         </div>
                         <p className="text-white/50 text-sm leading-relaxed mb-4">
